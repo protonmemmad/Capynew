@@ -1,0 +1,17 @@
+# Local-only files created by the admin panel.
+# admins.php holds bcrypt password hashes and is auto-generated on first run
+# so each deployment gets its own credentials instead of inheriting a default.
+data/admins.php
+
+# Automatic backup made before each save of events.json
+data/events.json.bak
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# PHP built-in server log (if redirected to file)
+php-server.log
